@@ -1,5 +1,5 @@
 {
-  "recorded_from": "ghcr.io/vavallee/bindery@sha256:ef2f2c70c55fec187ac2a4834fa2820161dd7831503fc91e6b04f1e2e8f0d126",
+  "recorded_from": "ghcr.io/vavallee/bindery@sha256:3ba46ddae8d66123539761104adc82763ddff70d3c1d934e5f107af287ce04ec",
   "note": "Bindery is claimed with the administrator lemonfiber minted rather than an account at an outside service, so this is unsupported.",
   "request": {"method": "POST", "path": "/lemonfiber/owner.claim/v1/claimed_by", "accept": "application/json"},
   "response": {

@@ -1,5 +1,5 @@
 {
-  "recorded_from": "ghcr.io/vavallee/bindery@sha256:ef2f2c70c55fec187ac2a4834fa2820161dd7831503fc91e6b04f1e2e8f0d126",
+  "recorded_from": "ghcr.io/vavallee/bindery@sha256:3ba46ddae8d66123539761104adc82763ddff70d3c1d934e5f107af287ce04ec",
   "note": "What a fresh Bindery is downloading: nothing.",
   "request": {"method": "POST", "path": "/lemonfiber/library.curate/v1/queue", "accept": "application/json"},
   "response": {
